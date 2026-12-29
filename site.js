@@ -65,7 +65,7 @@ if (stage) {
     centre = b; show(b);
   };
   const step = dt => {
-    const fit = Math.min(1, 10 / Math.max(1, B.filter(b => b.on).length - 1));
+    const fit = Math.min(1, 9 / Math.max(1, B.filter(b => b.on).length - 1));
     const spin = paused || hover ? 0 : .07 * dt, ease = Math.min(1, dt * 5);
     const c = Math.cos(spin), s = Math.sin(spin);
     for (const b of B) {
